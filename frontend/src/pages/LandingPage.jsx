@@ -10,7 +10,7 @@ import Model from "../components/Model";
 import { UserContext } from "../context/userContext";
 import ProfileInfoCard from "../components/Card/ProfileInfoCard";
 import Footer from "../components/Layout/Footer";
-import LOGO_IMG from "../assets/logo.png";
+import LOGO_IMG from "../assets/Logo.png";
 
 const LandingPage = () => {
   const { user } = useContext(UserContext);
