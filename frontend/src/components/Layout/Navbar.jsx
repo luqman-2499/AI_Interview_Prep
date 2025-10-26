@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import ProfileInfoCard from "../Card/ProfileInfoCard";
-import LOGO_IMG from "../../assets/logo.png";
+import LOGO_IMG from "../../assets/Logo.png";
 
 const Navbar = () => {
   return (

@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { FaInstagram, FaYoutube, FaFacebookF, FaTwitter } from "react-icons/fa";
-import LOGO_IMG from "../../assets/logo.png";
+import LOGO_IMG from "../../assets/Logo.png";
 
 const Footer = () => {
   return (
